@@ -1,0 +1,50 @@
+/* Spacing */
+.mt-1 {
+	margin-top: 0.5rem;
+}
+.mt-2 {
+	margin-top: 1rem;
+}
+.mt-3 {
+	margin-top: 2rem;
+}
+.p-1 {
+	padding: 0.5rem;
+}
+.p-2 {
+	padding: 1rem;
+}
+
+/* Flexbox */
+.flex {
+	display: flex;
+}
+.flex-row {
+	flex-direction: row;
+}
+.flex-col {
+	flex-direction: column;
+}
+.items-center {
+	align-items: center;
+}
+.justify-center {
+	justify-content: center;
+}
+.justify-between {
+	justify-content: space-between;
+}
+
+/* Grid */
+.grid {
+	display: grid;
+}
+.grid-2 {
+	grid-template-columns: repeat(2, 1fr);
+}
+.grid-3 {
+	grid-template-columns: repeat(3, 1fr);
+}
+.gap-1 {
+	gap: 1rem;
+}

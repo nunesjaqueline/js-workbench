@@ -1,0 +1,39 @@
+@import "./mini-css/_mini.css";
+
+/* Basis Body Style */
+body {
+	font-family: var(--font-body);
+	background: var(--color-bg);
+	color: var(--color-text);
+	line-height: 1.5;
+}
+
+.workbench-wrapper.flex {
+	text-align: center;
+	.input-wrapper {
+		padding: 2rem;
+
+		h1 {
+			margin-bottom: 1rem;
+		}
+
+		textarea {
+			height: 30vh;
+			width: 320px;
+		}
+	}
+
+	.output-wrapper {
+		pre {
+			display: block;
+			font-family: monospace;
+			white-space: pre;
+			margin: 1em 0;
+			width: 10;
+		}
+	}
+
+	.button-wrapper {
+		padding: 2rem 1rem;
+	}
+}

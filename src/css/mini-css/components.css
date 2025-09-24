@@ -1,0 +1,21 @@
+/* Buttons */
+.btn {
+	padding: 0.5em 1em;
+	border-radius: 0.5em;
+	border: none;
+	background: var(--color-accent);
+	color: white;
+	cursor: pointer;
+}
+.btn:hover {
+	opacity: 0.9;
+}
+
+/* Cards */
+.card {
+	background: var(--color-bg);
+	border: 1px solid #ddd;
+	border-radius: 0.5em;
+	padding: 1rem;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}

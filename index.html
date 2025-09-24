@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<link rel="stylesheet" href="./dist/styles.css" />
+		<title>js-workbench</title>
+	</head>
+	<body>
+		<dark-mode class="mt-2 flex justify-center"></dark-mode>
+		<div class="workbench-wrapper flex flex-col items-center justify-between">
+			<div class="input-wrapper flex flex-col items-center justify-between">
+				<h1>JavaScript Workbench</h1>
+				<textarea name="code" id="code" cols="auto"> return  'hai';</textarea>
+			</div>
+			<div class="button-wrapper">
+				<button class="btn" id="run">run</button>
+				<button class="btn" id="clear">clear</button>
+			</div>
+			<div class="output-wrapper">
+				<pre id="output"></pre>
+			</div>
+		</div>
+
+		<script>
+			document.querySelector("#run").addEventListener("click", function () {
+				let code = document.querySelector("#code").value;
+				let output = document.querySelector("#output");
+
+				let myFunction = new Function(code);
+				let result = myFunction();
+
+				output.textContent = String(result);
+			});
+
+			document.querySelector("#clear").addEventListener("click", function () {
+				output.textContent = "";
+			});
+		</script>
+
+		<script type="module" src="./src/js/main.js"></script>
+	</body>
+</html>
